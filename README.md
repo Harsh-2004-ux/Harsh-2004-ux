@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack & React Native Developer from India 🇮🇳</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=HarshendraSingh&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
