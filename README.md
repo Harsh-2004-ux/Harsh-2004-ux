@@ -13,7 +13,7 @@
 - 💻 Full Stack & React Native Developer
 - 🌱 Currently learning **React Native, TypeScript, Node.js & Docker**
 - 👨‍💻 Solving DSA problems in C++
-- 📫 Reach me at **yourmail@gmail.com**
+- 📫 Reach me at **harshendra2018@gmail.com**
 
 ---
 
